@@ -1,9 +1,219 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-  </head>
-  <body></body>
-</html>
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>You’re invited: Leighton turns 1</title>
+<!-- SHARE PREVIEW: replace YOUR-SITE with your real web address -->
+<meta name="description" content="Come celebrate Leighton’s first birthday on December 27, 2026 at 11:00 AM.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="You’re invited! Leighton is turning ONE 🎂">
+<meta property="og:description" content="Sunday, December 27, 2026 at 11:00 AM. Tap to open your invitation 💌">
+<meta property="og:url" content="https://YOUR-SITE/">
+<meta property="og:image" content="https://YOUR-SITE/preview.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Chewy&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#a8722f;--champ:#e4c58d;--cream:#f6f0d8;--pink:#8fbc6b;--ink:#4a321f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:400 1.05rem/1.6 'Fredoka',Georgia,serif;color:var(--ink);text-align:center;min-height:100vh;background:radial-gradient(circle at 50% 20%,#fffbea,#dcebb8 45%,#5f8f4a)fixed;overflow-x:hidden}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:9}
+h1,h2,.script{font-family:'Chewy',cursive;font-weight:400;line-height:1.2}
+#gate{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;padding:20px;transition:opacity .8s,transform .8s}
+#gate h2{font-size:2.3rem}
+#env{position:relative;width:min(86vw,420px);aspect-ratio:3/2;border:0;background:none;cursor:pointer;perspective:1000px;animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px)}}
+#env span{position:absolute;display:block}
+.back{inset:0;background:#8a5a2b;border-radius:8px;box-shadow:0 24px 45px #7a55404d}
+.card{left:7%;right:7%;top:8%;height:84%;background:#fffcef;border:1px solid var(--gold);outline:4px double var(--champ);outline-offset:-10px;z-index:1;transition:transform 1.2s .7s cubic-bezier(.2,.8,.2,1);font:2rem/1.4 'Chewy',cursive;color:var(--ink);padding-top:9%}
+.front{inset:0;z-index:2;border-radius:8px;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);background:linear-gradient(35deg,#b98145 49.6%,#dca965 50%,#c99250)}
+.flap{inset:0 0 40%;z-index:3;transform-origin:top;transition:transform .8s,z-index 0s .4s}
+.flap:before{content:"";position:absolute;inset:0;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(#e8bd7c,#b57b3d)}
+.seal{left:calc(50% - 42px);top:calc(60% - 42px);width:84px;height:84px;z-index:4;border-radius:50%;filter:drop-shadow(0 5px 5px #0006);transition:opacity .4s,transform .4s}
+.tap{left:0;right:0;bottom:7%;z-index:4;font:700 1.25rem 'Fredoka',serif;color:var(--ink);letter-spacing:.08em}
+.open#env{animation:none}
+.open .flap{transform:rotateX(180deg);z-index:0}
+.open .seal{opacity:0;transform:scale(1.8)}
+.open .tap{opacity:0}
+.open .card{transform:translateY(-58%) scale(1.04)}
+.gone{opacity:0;transform:scale(1.25)}
+main{display:none;max-width:640px;margin:auto;padding:24px 14px 90px}
+main.show{display:block;animation:in 1.2s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:perspective(900px) rotateX(20deg) translateY(80px) scale(.85)}}
+article{background:#fffcef;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:-10px;border-radius:220px 220px 16px 16px;padding:52px 24px 40px;box-shadow:0 25px 60px #7a554033}
+.photo{position:relative;width:min(100%,400px);margin:0 auto 34px}
+.photo img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:200px 200px 12px 12px;border:6px solid #fff;box-shadow:0 0 0 3px var(--gold),0 0 0 10px var(--pink),0 0 0 12px var(--gold)}
+.photo b{position:absolute;font-size:3rem;font-weight:400}
+h1{font-size:clamp(2.7rem,12vw,4.2rem);color:#356b2c}
+#name{font-size:clamp(2.6rem,11vw,3.8rem);margin:18px 0 0;color:#8a4f1d}
+h3{font-size:1.5rem}
+dl{margin:28px 0;border-block:1px solid var(--champ);padding:8px}
+dt{font-weight:700;color:#356b2c;margin-top:10px}
+#msg{white-space:pre-line}
+#count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 28px}
+#count div{background:var(--cream);border:1px solid var(--champ);border-radius:40px 40px 8px 8px;padding:12px 0;font-size:.95rem}
+#count b{display:block;font-size:2rem}
+.btn{display:inline-block;font:700 1.1rem 'Fredoka',serif;color:var(--ink);background:linear-gradient(135deg,#ffe08a,#f2ac35);border:1px solid var(--gold);border-radius:30px;padding:11px 24px;margin:5px;cursor:pointer;text-decoration:none}
+.btn[aria-pressed=true]{background:var(--pink);box-shadow:0 0 0 3px var(--gold)}
+#mute{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:10;display:none}
+.end{font-size:2.6rem;margin-top:36px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}canvas{display:none}}
+.vine{position:fixed;font-size:clamp(2.4rem,9vw,5rem);pointer-events:none;z-index:8;opacity:.9}
+.hero{display:block;width:130px;margin:0 auto 14px}
+.pals{font-size:2.6rem;letter-spacing:.2em;margin:8px 0}
+#gate h2{color:#356b2c}
+.balloon{position:fixed;bottom:-90px;width:58px;height:72px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff9,var(--c) 45%);z-index:11;cursor:pointer;animation:rise 4.5s ease-out forwards}
+.balloon:after{content:"";position:absolute;top:100%;left:50%;width:1px;height:45px;background:#4a321f88}
+@keyframes rise{to{transform:translateY(-95vh)}}
+#guest{font:inherit;width:100%;max-width:300px;padding:10px 16px;border:2px solid var(--gold);border-radius:30px;text-align:center}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><symbol id="lion" viewBox="0 0 100 100"><g fill="#a4541c"><circle cx="50" cy="13" r="12" transform="rotate(0 50 50)"/><circle cx="50" cy="13" r="12" transform="rotate(30 50 50)"/><circle cx="50" cy="13" r="12" transform="rotate(60 50 50)"/><circle cx="50" cy="13" r="12" transform="rotate(90 50 50)"/><circle cx="50" cy="13" r="12" transform="rotate(120 50 50)"/><circle cx="50" cy="13" r="12" transform="rotate(150 50 50)"/><circle cx="50" cy="13" r="12" transform="rotate(180 50 50)"/><circle cx="50" cy="13" r="12" transform="rotate(210 50 50)"/><circle cx="50" cy="13" r="12" transform="rotate(240 50 50)"/><circle cx="50" cy="13" r="12" transform="rotate(270 50 50)"/><circle cx="50" cy="13" r="12" transform="rotate(300 50 50)"/><circle cx="50" cy="13" r="12" transform="rotate(330 50 50)"/><circle cx="50" cy="50" r="38"/></g>
+<g fill="#f6b93f"><circle cx="27" cy="27" r="10"/><circle cx="73" cy="27" r="10"/><circle cx="50" cy="53" r="31"/></g>
+<ellipse cx="50" cy="66" rx="18" ry="13" fill="#fff0c9"/><g fill="#3b2414"><circle cx="38" cy="47" r="4.5"/><circle cx="62" cy="47" r="4.5"/><path d="M43 58h14l-7 8z"/></g>
+<path d="M40 69q5 7 10-2q5 9 10 2" fill="none" stroke="#3b2414" stroke-width="2.5" stroke-linecap="round"/></symbol></svg>
+<div class="vine" style="left:-12px;top:-8px">🌿🌴</div><div class="vine" style="right:-12px;top:-8px">🌴🌿</div>
+<div class="vine" style="left:-10px;bottom:0">🐘🌿</div><div class="vine" style="right:-10px;bottom:60px">🌿🦒</div>
+<canvas id="fx"></canvas>
+<section id="gate">
+ <h2>You Have a Special Invitation!</h2>
+ <button id="env" aria-label="Open your invitation">
+  <span class="back"></span><span class="card">Leighton’s<br>Wild One</span><span class="front"></span><span class="flap"></span><span class="seal"><svg viewBox="0 0 100 100"><use href="#lion"/></svg></span><span class="tap">TAP ME 💌</span>
+ </button>
+</section>
+<main id="invite" tabindex="-1"><article>
+ <svg class="hero" viewBox="0 0 100 100" role="img" aria-label="Smiling lion"><use href="#lion"/></svg>
+ <div class="photo"><img id="photo" alt="The birthday celebrant"><b style="left:-16px;bottom:-22px">🐒</b><b style="right:-16px;top:35%">🌿</b></div>
+ <h1>YOU’RE INVITED!</h1><h3>Let’s Celebrate a Special Day!</h3>
+ <p class="pals">🐵🦓🐯🐘</p>
+ <h2 id="name"></h2><h3 id="age"></h3>
+ <dl><dt>Date</dt><dd id="date"></dd><dt>Time</dt><dd id="time"></dd><dt>Venue</dt><dd id="venue"></dd><dd id="addr"></dd></dl>
+ <p id="msg"></p>
+ <a class="btn" id="map" target="_blank" rel="noopener">📍 Open in Google Maps</a>
+ <h3 style="margin-top:28px">Counting down to the party</h3><div id="count"></div>
+ <h3>Will you join us?</h3>
+ <div id="rsvp"><button class="btn">Yes</button><button class="btn">No</button><button class="btn">Maybe</button></div>
+ <form id="yes" hidden><input id="guest" required minlength="3" maxlength="80" autocomplete="name" placeholder="Your full name" aria-label="Your full name"><button class="btn" id="ok">Confirm attendance</button></form>
+ <p id="note" role="status"></p>
+ <p class="script end">We Can’t Wait to Celebrate With You!</p>
+</article></main>
+<button class="btn" id="mute">🔊 Mute music</button>
+<script>
+/* ===== EDIT YOUR DETAILS HERE ===== */
+const C={
+ name:"Leighton Mauve Oclarit Paway",
+ age:"Our Wild One is turning 1!",
+ photo:"photo.jpg",
+ date:"2026-12-27",          // YYYY-MM-DD
+ time:"11:00",                  // 24-hour, e.g. "14:00"
+ venue:"Paway Residence",
+ address:"P-2, Blocktiendas Marelina, Bayugan City",
+ rsvpEmail:"joemer.oclarit@gmail.com",             // YOUR email: every "Yes" with a name is sent here
+ rsvpPhone:"",               // e.g. "+639XXXXXXXXX" to receive RSVPs by text
+ message:`🎀 YOU ARE INVITED! 🎀
+One year of love, laughter, and countless precious memories! 💕
+Our little bundle of joy is turning ONE! 🥳
+Come and join us as we celebrate this special milestone filled with fun, laughter, delicious food, and unforgettable memories.
+Your presence will make this celebration even more meaningful!
+🎂 Let’s make this first birthday magical!
+We can’t wait to celebrate with you! ❤️`
+};
+const $=id=>document.getElementById(id);
+const when=new Date(`${C.date}T${C.time||"00:00"}:00+08:00`);
+const fmt=o=>new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Manila",...o}).format(when);
+$("photo").src=C.photo;$("name").textContent=C.name;$("age").textContent=C.age;
+$("date").textContent=fmt({weekday:"long",month:"long",day:"numeric",year:"numeric"});
+$("time").textContent=C.time?fmt({hour:"numeric",minute:"2-digit"}):"To be announced";
+$("venue").textContent=C.venue;$("addr").textContent=C.address;$("msg").textContent=C.message;
+$("map").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(C.venue+", "+C.address);
+
+function tick(){
+ let s=Math.floor((when-Date.now())/1000);
+ if(s<=0){$("count").style.display="block";$("count").textContent="The celebration day is here! 🎉";return}
+ $("count").innerHTML=[["Days",s/86400],["Hours",s/3600%24],["Minutes",s/60%60],["Seconds",s%60]].map(([l,v])=>`<div><b>${Math.floor(v)}</b>${l}</div>`).join("");
+}
+tick();setInterval(tick,1000);
+
+/* Yes celebration: balloons float up and pop into confetti */
+function burst(px,py){for(let i=0;i<30;i++){const d=dot(1);d.x=px;d.y=py;P.push(d)}}
+function celebrate(){
+ burst(innerWidth/2,innerHeight/2);
+ if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+ for(let i=0;i<16;i++){
+  const b=document.createElement("span");b.className="balloon";b.setAttribute("aria-hidden","true");
+  b.style.cssText=`left:${5+Math.random()*80}%;--c:${["#5f9e45","#f2ac35","#e26d3d","#4ba3c7"][i%4]};animation-delay:${i*.08}s`;
+  document.body.append(b);
+  const pop=()=>{if(!b.isConnected)return;const r=b.getBoundingClientRect();burst(r.x+r.width/2,r.y+r.height/2);b.remove();sound()};
+  b.onclick=pop;setTimeout(pop,1400+i*200);
+ }
+}
+function sound(){
+ if(!ac||!vol.gain.value)return;const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;
+ o.frequency.setValueAtTime(500,t);o.frequency.exponentialRampToValueAtTime(90,t+.09);
+ g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+.1);o.connect(g).connect(vol);o.start(t);o.stop(t+.1);
+}
+
+$("rsvp").onclick=e=>{
+ const b=e.target.closest("button");if(!b)return;
+ [...$("rsvp").children].forEach(x=>x.setAttribute("aria-pressed",x===b));
+ const text=`RSVP for ${C.name}’s birthday: ${b.textContent}. From: `;
+ $("yes").hidden=b.textContent!=="Yes";
+ if(!$("yes").hidden){celebrate();$("note").textContent="Yay! Type your full name to confirm. 🎉";return}
+ send(text);
+};
+$("yes").onsubmit=async e=>{
+ e.preventDefault();
+ const name=$("guest").value.trim();
+ if(name.length<3){$("note").textContent="Please type your full name.";return}
+ $("ok").disabled=true;$("note").textContent="Sending…";
+ try{
+  if(!C.rsvpEmail)throw 0;
+  const r=await fetch("https://formsubmit.co/ajax/"+C.rsvpEmail,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
+   body:JSON.stringify({_subject:`RSVP YES: ${name}`,"Full name":name,Attending:"Yes"})});
+  const d=await r.json();
+  if(!r.ok||String(d.success)!=="true")throw d.message||("Error "+r.status);
+  $("yes").hidden=true;$("note").textContent=`Thank you, ${name}! You’re on the guest list. 🦁`;celebrate();
+ }catch(err){$("note").textContent="Your RSVP was not sent. Please try again or message the family. ("+(err.message||err||"No email set")+")"}
+ $("ok").disabled=false;
+};
+async function send(text){
+ if(C.rsvpPhone){$("note").textContent="Add your name, then send the text.";location.href=`sms:${C.rsvpPhone}?&body=${encodeURIComponent(text)}`;return}
+ try{
+  if(navigator.share){await navigator.share({text});$("note").textContent="Thank you!"}
+  else{await navigator.clipboard.writeText(text);$("note").textContent="Reply copied. Paste it to the family, with your name."}
+ }catch{$("note").textContent="Not sent yet. Please message the family with your answer."}
+};
+
+/* Music: a soft original music-box loop, no audio file needed */
+let ac,vol,n=0;
+function music(){
+ const A=window.AudioContext||window.webkitAudioContext;if(!A)return;
+ ac=new A();vol=ac.createGain();vol.connect(ac.destination);
+ const notes=[523,659,784,1047,880,784,659,784,587,698,880,1175,988,880,784,587];
+ setInterval(()=>{if(ac.state!=="running")return;const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;
+  o.frequency.value=notes[n++%notes.length];g.gain.setValueAtTime(.09,t);g.gain.exponentialRampToValueAtTime(.001,t+1.2);
+  o.connect(g).connect(vol);o.start(t);o.stop(t+1.2)},420);
+ $("mute").style.display="block";
+}
+$("mute").onclick=()=>{const m=vol.gain.value>0;vol.gain.value=m?0:1;$("mute").textContent=m?"🔇 Play music":"🔊 Mute music"};
+
+/* Floating glitter + reveal burst */
+const cv=$("fx"),x=cv.getContext("2d");let P=[];
+const size=()=>{cv.width=innerWidth;cv.height=innerHeight};size();onresize=size;
+const dot=burst=>{const a=Math.random()*6.3,v=burst?2+Math.random()*7:0;return{
+ x:burst?innerWidth/2:Math.random()*innerWidth,y:burst?innerHeight/2:Math.random()*innerHeight,
+ vx:Math.cos(a)*v,vy:burst?Math.sin(a)*v:-.15-Math.random()*.4,r:1+Math.random()*3,life:burst?90:1e9,
+ c:["#ffd45c","#7fb45a","#fff6c8","#e89a3c"][Math.random()*4|0]}};
+for(let i=0;i<50;i++)P.push(dot());
+(function draw(t){x.clearRect(0,0,cv.width,cv.height);
+ P=P.filter(p=>p.life-->0);
+ for(const p of P){p.x+=p.vx;p.y+=p.vy;p.vx*=.97;if(p.life<100)p.vy*=.97;else if(p.y<0)p.y=cv.height;
+  x.globalAlpha=.55+.45*Math.sin(t/400+p.r*9);x.fillStyle=x.shadowColor=p.c;x.shadowBlur=8;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}
+ requestAnimationFrame(draw)})(0);
+
+$("env").onclick=()=>{
+ if($("env").classList.contains("open"))return;
+ $("env").classList.add("open");music();
+ setTimeout(()=>{for(let i=0;i<140;i++)P.push(dot(1))},900);
+ setTimeout(()=>$("gate").classList.add("gone"),2300);
+ setTimeout(()=>{$("gate").style.display="none";$("invite").classList.add("show");scrollTo(0,0);$("invite").focus({preventScroll:true})},3100);
+};
+</script></body></html>
